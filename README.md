@@ -27,16 +27,21 @@ you go on as another of the sixteen, in theirs, from level 1.
 In development, and played on every new build by the two people making it. The first twenty
 floors of the Tower play end to end: you come down in a crater, are pulled out by a stranger called
 Bram, walk to the city at the Tower's foot, shut your first gate and climb, finding a chapter of who
-you were every five floors. The company fights in real time with pause; the one you play is also
-fought by hand, with a dodge, a lock-on and stamina. It plays with a mouse, a controller or a phone's
+you were every five floors. Fights run in real time with pause. You play one hero by hand, with a
+dodge, a lock-on and stamina, and steer the rest of the company with a single word: with me, all in,
+or hold back. It plays with a mouse, a controller or a phone's
 touch screen.
 
 What is new lately:
 
+- **The whole game at an angle**: every land, village, city and fight is now drawn in the isometric
+  look, and the camera turns four ways. The old view from above is retired.
+- **Every fight is led by you**: your own hero answers to your hands, and a line under each
+  companion says what they are doing.
+- **Towns that keep a day**: the light turns from morning to midday, dusk and night, and many people
+  go indoors after dark. The sun throws shadows, and water and lava move.
 - **A Test lab** on the title screen: short slices of the game, each played on its own, with your
   voice and notes sent straight to the makers at the end.
-- **An isometric look**, on trial beside the view from above: every land of the game, its villages,
-  the city and the weather, all drawn at a tilted angle.
 - **A new shape for the world**: one Tower at the heart, and round it a land of their own for each
   of the sixteen. It is the game's map now: you come down in your own.
 - **Villages with life in them**: people who stroll to the well and the stalls, stop to talk and
